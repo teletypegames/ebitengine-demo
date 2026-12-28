@@ -1,5 +1,6 @@
 {
   "name": "ebitenginedemo",
+  "product": "c64-demo",
   "title": "Ebitengine Demo",
   "author": "Teletype Games",
   "desc": "It's a simple demo program in Ebitengine",
